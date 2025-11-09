@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="myAddress" class="fit.iuh.Address">
+        <constructor-arg value="TP. HCM"/>
+        <constructor-arg value="Quận 1"/>
+        <constructor-arg value="Việt Nam"/>
+    </bean>
+
+    <bean id="employee1" class="fit.iuh.Employee">
+        <constructor-arg value="101"/>
+        <constructor-arg value="Nguyễn Văn A"/>
+        <constructor-arg ref="myAddress"/> </bean>
+
+    <bean id="employee2" class="fit.iuh.Employee">
+        <property name="id" value="102"/>
+        <property name="name" value="Trần Thị B"/>
+        <property name="address" ref="myAddress"/> </bean>
+
+</beans>
